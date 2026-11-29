@@ -1,0 +1,16 @@
+{
+  "name": "КВАНТ",
+  "short_name": "КВАНТ",
+  "start_url": "/-Kvant/",
+  "scope": "/-Kvant/",
+  "display": "standalone",
+  "background_color": "#0f0f13",
+  "theme_color": "#0f0f13",
+  "icons": [
+    {
+      "src": "istockphoto-508139163-612x612 (1).jpg",
+      "sizes": "612x612",
+      "type": "image/jpeg"
+    }
+  ]
+}
